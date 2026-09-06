@@ -1,5 +1,7 @@
 # 🃏 卡牌工坊 (Card Workshop)
 
+🌐 **線上使用：[卡牌設計網站](https://cagoooo.github.io/card/)**
+
 這是一個完全開源、純前端（Serverless）的桌遊原形設計與列印平台。
 您可以在此打造專屬的卡牌遊戲、大富翁圖板與共用卡背，並且一鍵輸出完美的 PDF 供實體列印。
 
@@ -83,7 +85,7 @@ pnpm --filter @workspace/card-designer build
 - Repository：`cagoooo/card`
 - 可見性：公開
 - 主要技術：TypeScript
-- 線上入口：未在 GitHub repository metadata 設定
+- 線上入口：<https://cagoooo.github.io/card/>
 
 ### 可以怎麼應用
 
